@@ -9,19 +9,19 @@ RELEASES = [
   {
     name: "longyu linux x86_64",
     filename: "longyu-bot-linux-x86_64",
-    url: "https://github.com/Yuurisan-N1/Longyo-Mine/releases/latest/download/longyu-bot-linux-x86_64",
+    url: "https://github.com/Yuurisan-N1/Longyu-Mine/releases/latest/download/longyu-bot-linux-x86_64",
     chmod: true,
   },
   {
     name: "longyu macos aarch64",
     filename: "longyu-bot-macos-aarch64",
-    url: "https://github.com/Yuurisan-N1/Longyo-Mine/releases/latest/download/longyu-bot-macos-aarch64",
+    url: "https://github.com/Yuurisan-N1/Longyu-Mine/releases/latest/download/longyu-bot-macos-aarch64",
     chmod: true,
   },
   {
     name: "longyu windows x86_64",
     filename: "longyu-bot-windows-x86_64",
-    url: "https://github.com/Yuurisan-N1/Longyo-Mine/releases/latest/download/longyu-bot-windows-x86_64",
+    url: "https://github.com/Yuurisan-N1/Longyu-Mine/releases/latest/download/longyu-bot-windows-x86_64.exe",
     chmod: false,
   },
 ].freeze
